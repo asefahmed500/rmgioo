@@ -1,0 +1,6 @@
+{
+  "name": "rmgio",
+  "description": "Mobile CRM for Ready-Made Garments (RMG) sales executives to track orders, samples, specs, and documents with offline support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

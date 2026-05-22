@@ -1,0 +1,25 @@
+1038:                        Icon(Icons.Default.FiberNew, contentDescription = "Transition")
+1048:                            Icon(Icons.Default.AddCircle, contentDescription = "Revision")
+1139:                            imageVector = Icons.Default.QrCodeScanner,
+1171:                            Icon(Icons.Default.AddCircle, contentDescription = "Request")
+1243:                            Icon(Icons.Default.OpenInNew, contentDescription = "View", modifier = Modifier.size(12.dp))
+1260:                    Icon(Icons.Default.FiberNew, contentDescription = "Transition Icon", tint = MaterialTheme.colorScheme.primary)
+1276:                            Icon(Icons.Default.ExpandMore, contentDescription = "Expand")
+1336:                                            Icon(Icons.Default.PhotoCamera, contentDescription = "Camera Icon", modifier = Modifier.size(14.dp), tint = MaterialTheme.colorScheme.primary)
+1393:                    Icon(Icons.Default.Feedback, contentDescription = "Revision", tint = MaterialTheme.colorScheme.primary)
+1811:                                    Icon(Icons.Default.Verified, "Approved Stamp", tint = Color(0xFF1B803D), modifier = Modifier.size(14.dp))
+1825:                                    Icon(Icons.Default.HourglassBottom, "In Review", tint = Color(0xFFB45309), modifier = Modifier.size(14.dp))
+1858:                                imageVector = if (isValidForApproval) Icons.Default.CheckCircle else Icons.Default.Warning,
+1901:                                Icon(Icons.Default.Lock, contentDescription = null, modifier = Modifier.size(16.dp))
+1925:                        Icon(Icons.Default.Add, contentDescription = "New Draft")
+1937:                        Icon(Icons.Default.Edit, contentDescription = "Edit Draft")
+1953:                    Icon(Icons.Default.PictureAsPdf, contentDescription = "Export PDF")
+2060:                            imageVector = if (inCompareMode) Icons.Default.GridOff else Icons.Default.Compare,
+2097:                                        Icon(Icons.Default.ArrowDropDown, null, modifier = Modifier.size(14.dp))
+2185:                                    imageVector = if (specItem.approved) Icons.Default.CheckCircle else Icons.Default.Edit,
+2479:                    Icon(Icons.Default.PictureAsPdf, null, tint = Color(0xFFEF4444))
+2603:                    Icon(Icons.Default.Verified, null, tint = Color(0xFF16A34A))
+2874:                            Icon(Icons.Default.ExpandMore, contentDescription = "Expand")
+2894:                        Icon(Icons.Default.CalendarToday, contentDescription = "Calendar", modifier = Modifier.size(14.dp))
+2907:                        Icon(Icons.Default.Upload, contentDescription = "Upload")
+3026:                        Icon(Icons.Default.Send, contentDescription = "Send", modifier = Modifier.size(14.dp))

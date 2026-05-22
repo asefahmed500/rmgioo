@@ -1,0 +1,14 @@
+112:                Icon(Icons.Default.ArrowBack, contentDescription = "Back", tint = MaterialTheme.colorScheme.onBackground)
+259:                    imageVector = Icons.Default.SwapHoriz,
+341:                            imageVector = if (isAdvance) Icons.Default.TrendingUp else Icons.Default.TrendingDown,
+380:                                        Icon(Icons.Default.Mic, contentDescription = "Simulate vocal note transcription", tint = MaterialTheme.colorScheme.primary)
+421:                                                imageVector = if (inputReceiptPhotoAttached) Icons.Default.Check else Icons.Default.PhotoCamera,
+457:                                                imageVector = if (inputPoFileAttached) Icons.Default.Check else Icons.Default.UploadFile,
+645:                                        Icons.Default.CheckCircle, 
+689:                                Icon(Icons.Default.Build, contentDescription = "Factory", modifier = Modifier.size(10.dp), tint = MaterialTheme.colorScheme.onSecondaryContainer)
+728:                                Icon(Icons.Default.Remove, contentDescription = "Decrease 5%", modifier = Modifier.size(16.dp))
+738:                                Icon(Icons.Default.Add, contentDescription = "Increase 5%", modifier = Modifier.size(16.dp))
+860:                            Icon(Icons.Default.Save, contentDescription = "Save ship")
+977:                                Icon(Icons.Default.OpenInNew, contentDescription = "Open Portal Link", modifier = Modifier.size(16.dp), tint = MaterialTheme.colorScheme.primary)
+1001:                                Icon(Icons.Default.AssignmentLate, contentDescription = "Alert icon", tint = MaterialTheme.colorScheme.error)
+1016:                                Icon(Icons.Default.FiberNew, contentDescription = "Create Revision")
